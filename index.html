@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mission Panchayat — your focused study material library.">
+  <title>Mission Panchayat — Study Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><a class="brand" href="index.html" aria-label="Mission Panchayat home"><span class="brand-mark">MP</span><span>Mission Panchayat</span></a><nav aria-label="Primary navigation"><a href="index.html">Home</a><a href="#recent">Recent</a></nav><div class="header-actions"><a class="icon-button" href="category.html?view=favorites" aria-label="Open favorites" title="Favorites"><i data-lucide="heart"></i><span class="desktop-label">Favorites</span></a><button class="icon-button" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode"><i data-lucide="moon"></i></button></div></header>
+  <main id="main">
+    <section class="hero" id="library"><p class="eyebrow">YOUR DIGITAL STUDY SHELF</p><p class="hero-name">Mission Panchayat</p><h1>What should we <span>study</span> today?</h1><p class="hero-copy">Find focused notes, e-books, and class materials — organized for your next breakthrough.</p><div class="category-grid hero-categories" id="category-grid" aria-label="Study material categories"></div><label class="search-box hero-search"><i data-lucide="search"></i><input id="global-search" type="search" autocomplete="off" placeholder="Search notes, subjects, or topics…"><kbd>⌘ K</kbd></label><div id="search-results" class="search-results" aria-live="polite"></div></section>
+    <section id="recent" class="section wrap" hidden><div class="section-heading"><div><p class="eyebrow">PICK UP WHERE YOU LEFT OFF</p><h2>Recently opened</h2></div><a class="text-link" href="category.html?view=recent">View all <i data-lucide="arrow-up-right"></i></a></div><div class="document-grid" id="recent-list"></div></section>
+  </main>
+  <footer><a class="brand" href="index.html"><span class="brand-mark">MP</span><span>Mission Panchayat</span></a><p>Built for deliberate learning.</p><p>© <span id="year"></span> Mission Panchayat</p></footer>
+  <script src="https://unpkg.com/lucide@latest"></script><script type="module" src="assets/js/app.js"></script>
+</body></html>

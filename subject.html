@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Subject — Mission Panchayat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body data-page="subject"><a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">MP</span><span>Mission
+                Panchayat</span></a>
+        <nav aria-label="Primary navigation"><a href="index.html">Home</a><a href="index.html#recent">Recent</a></nav>
+        <div class="header-actions"><a class="icon-button" href="category.html?view=favorites"
+                aria-label="Open favorites"><i data-lucide="heart"></i><span
+                    class="desktop-label">Favorites</span></a><button class="icon-button" id="theme-toggle"
+                aria-label="Toggle dark mode"><i data-lucide="moon"></i></button></div>
+    </header>
+    <main id="main" class="wrap page-main">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><i
+                data-lucide="chevron-right"></i><a href="category.html?category=live">Live Classes PDF</a><i
+                data-lucide="chevron-right"></i><span id="crumb-current">Subject</span></nav>
+        <div class="library-intro">
+            <div>
+                <p class="eyebrow">LIVE CLASSES PDF</p>
+                <h1 id="subject-title">Subject</h1>
+                <p id="subject-description">Class material ordered by class number.</p>
+            </div><label class="search-box"><i data-lucide="search"></i><input id="subject-search" type="search"
+                    placeholder="Search this subject…"></label>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="document-grid full-grid" id="document-list"></div>
+        <div class="empty-state" id="empty-state" hidden><i data-lucide="folder-open"></i>
+            <h2>No PDFs yet</h2>
+            <p>Materials for this subject will appear here as they are uploaded.</p>
+        </div>
+    </main>
+    <footer><a class="brand" href="index.html"><span class="brand-mark">MP</span><span>Mission Panchayat</span></a>
+        <p>Built for deliberate learning.</p>
+        <p>© <span id="year"></span> Mission Panchayat</p>
+    </footer>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="assets/js/app.js"></script>
+</body>
+
+</html>

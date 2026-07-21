@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0f172a">
+    <title>Reader — Mission Panchayat</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/app.css">
+</head>
+
+<body class="viewer-body">
+    <main class="reader" id="reader">
+        <header class="reader-toolbar"><a class="reader-back" href="category.html" aria-label="Back to library"><i
+                    data-lucide="arrow-left"></i></a>
+            <div class="reader-title"><strong id="reader-document-title">Loading document…</strong><span
+                    id="reader-document-meta"></span></div>
+            <div class="reader-controls"><button id="thumbnail-toggle" class="tool-button" title="Toggle thumbnails"
+                    aria-label="Toggle page thumbnails"><i data-lucide="panel-left"></i></button><button id="prev-page"
+                    class="tool-button" title="Previous page" aria-label="Previous page"><i
+                        data-lucide="chevron-left"></i></button><label class="page-input"><input id="page-number"
+                        type="number" min="1" value="1" aria-label="Page number"><span>/ <span
+                            id="page-count">—</span></span></label><button id="next-page" class="tool-button"
+                    title="Next page" aria-label="Next page"><i data-lucide="chevron-right"></i></button><span
+                    class="tool-divider"></span><button id="zoom-out" class="tool-button" title="Zoom out"
+                    aria-label="Zoom out"><i data-lucide="minus"></i></button><span id="zoom-label">100%</span><button
+                    id="zoom-in" class="tool-button" title="Zoom in" aria-label="Zoom in"><i
+                        data-lucide="plus"></i></button><button id="fit-width" class="tool-button wide-tool"
+                    title="Fit width">Fit width</button><span class="tool-divider"></span>
+                <div class="reader-search"><i data-lucide="search"></i><input id="pdf-search" type="search"
+                        placeholder="Find in document"><span id="search-count"></span><button id="search-prev"
+                        aria-label="Previous result"><i data-lucide="chevron-up"></i></button><button id="search-next"
+                        aria-label="Next result"><i data-lucide="chevron-down"></i></button></div><button
+                    id="favorite-toggle" class="tool-button" title="Save favorite" aria-label="Save favorite"><i
+                        data-lucide="heart"></i></button><a id="download-pdf" class="tool-button" title="Download"
+                    aria-label="Download PDF" download><i data-lucide="download"></i></a><button id="print-pdf"
+                    class="tool-button" title="Print" aria-label="Print PDF"><i
+                        data-lucide="printer"></i></button><button id="fullscreen" class="tool-button"
+                    title="Fullscreen" aria-label="Fullscreen"><i data-lucide="maximize"></i></button>
+            </div>
+        </header>
+        <div class="reader-main">
+            <aside id="thumbnails" class="thumbnails" aria-label="Page thumbnails">
+                <div id="thumbnail-list"></div>
+            </aside>
+            <section id="pdf-container" class="pdf-container" aria-label="PDF document">
+                <div class="pdf-status" id="pdf-status"><span class="loader"></span>
+                    <p>Preparing your reading space…</p>
+                </div>
+                <div id="pages" class="pages"></div>
+            </section>
+        </div>
+    </main>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="assets/js/viewer.js"></script>
+</body>
+
+</html>
